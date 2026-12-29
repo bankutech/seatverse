@@ -16,19 +16,21 @@ Sightline values and previews are geometry simulations derived from the venue mo
 
 ## Non-obvious technologies and libraries
 
-[![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-9-000000?style=for-the-badge&logo=react&logoColor=61DAFB)](https://r3f.docs.pmnd.rs/)
-[![Three.js](https://img.shields.io/badge/Three.js-0.188-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
-[![Zustand](https://img.shields.io/badge/Zustand-5-443E38?style=for-the-badge)](https://zustand-demo.pmnd.rs/)
-[![Vite](https://img.shields.io/badge/Vite%208%20%2B%20Rolldown-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy%202-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)
-[![Alembic](https://img.shields.io/badge/Alembic-Migrations-2B2B2B?style=for-the-badge)](https://alembic.sqlalchemy.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2016-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![pg8000](https://img.shields.io/badge/pg8000-Pure%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/tlocke/pg8000)
-[![Blender](https://img.shields.io/badge/Blender-GLB%20LODs-F5792A?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
-[![Vitest](https://img.shields.io/badge/Vitest-74%20Passed-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
-[![Playwright](https://img.shields.io/badge/Playwright-E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
-[![Instrument Sans](https://img.shields.io/badge/Font-Instrument%20Sans%20Variable-111114?style=for-the-badge&logo=googlefonts&logoColor=white)](https://fonts.google.com/specimen/Instrument+Sans)
+<p align="left">
+  <a href="https://r3f.docs.pmnd.rs/"><img alt="React Three Fiber" src="https://img.shields.io/badge/React%20Three%20Fiber-9-000000?style=for-the-badge&logo=react&logoColor=61DAFB" /></a>
+  <a href="https://threejs.org/"><img alt="Three.js" src="https://img.shields.io/badge/Three.js-0.188-000000?style=for-the-badge&logo=three.js&logoColor=white" /></a>
+  <a href="https://zustand-demo.pmnd.rs/"><img alt="Zustand" src="https://img.shields.io/badge/Zustand-5-443E38?style=for-the-badge" /></a>
+  <a href="https://vite.dev/"><img alt="Vite" src="https://img.shields.io/badge/Vite%208%20%2B%20Rolldown-646CFF?style=for-the-badge&logo=vite&logoColor=white" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
+  <a href="https://www.sqlalchemy.org/"><img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy%202-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" /></a>
+  <a href="https://alembic.sqlalchemy.org/"><img alt="Alembic" src="https://img.shields.io/badge/Alembic-Migrations-2B2B2B?style=for-the-badge" /></a>
+  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL%2016-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
+  <a href="https://github.com/tlocke/pg8000"><img alt="pg8000" src="https://img.shields.io/badge/pg8000-Pure%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
+  <a href="https://www.blender.org/"><img alt="Blender" src="https://img.shields.io/badge/Blender-GLB%20LODs-F5792A?style=for-the-badge&logo=blender&logoColor=white" /></a>
+  <a href="https://vitest.dev/"><img alt="Vitest" src="https://img.shields.io/badge/Vitest-74%20Passed-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" /></a>
+  <a href="https://playwright.dev/"><img alt="Playwright" src="https://img.shields.io/badge/Playwright-E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" /></a>
+  <a href="https://fonts.google.com/specimen/Instrument+Sans"><img alt="Instrument Sans" src="https://img.shields.io/badge/Font-Instrument%20Sans%20Variable-111114?style=for-the-badge&logo=googlefonts&logoColor=white" /></a>
+</p>
 
 - [**React Three Fiber**](https://r3f.docs.pmnd.rs/) and [**Drei**](https://drei.docs.pmnd.rs/) — React renderer and helpers over [**Three.js**](https://threejs.org/), used to manage instanced seating meshes (`InstancedMesh`), camera rigs, and demand-based invalidation.
 - [**Zustand**](https://zustand-demo.pmnd.rs/) — Minimal state store for auth hydration and persistent multi-seat selection (`sessionStorage`) without Context provider nesting.
