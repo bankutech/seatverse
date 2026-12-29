@@ -1,0 +1,2776 @@
+[
+  {
+    "format": "standard",
+    "dims": {
+      "label": "Standard 2D",
+      "size": "16.0 × 7.4 m",
+      "note": "Curtain-framed multiplex screen on the auditorium centre axis.",
+      "width": 16,
+      "height": 7.4,
+      "centerY": 5.8,
+      "curvature": 0,
+      "aspectRatio": "2.16:1",
+      "atmos": false,
+      "darkHouse": false,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "Standard Multiplex",
+        "kind": "projection",
+        "center": [
+          0,
+          5.8,
+          -14.15
+        ],
+        "width": 16,
+        "height": 7.4,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0,
+        "aspect_ratio": "2.16:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -5.76,
+          4.912,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          4.912,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          5.76,
+          4.912,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.168,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.168,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "imax",
+    "dims": {
+      "label": "IMAX-Style",
+      "size": "22.2 × 11.8 m",
+      "note": "Steeply raked large-format curved 1.90:1 canvas (geometry-modelled, not IMAX-certified).",
+      "width": 22.2,
+      "height": 11.8,
+      "centerY": 7.2,
+      "curvature": 0.9324,
+      "aspectRatio": "1.90:1",
+      "atmos": true,
+      "darkHouse": true,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "IMAX-Style",
+        "kind": "projection",
+        "center": [
+          0,
+          7.2,
+          -14.15
+        ],
+        "width": 22.2,
+        "height": 11.8,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0.9324,
+        "aspect_ratio": "1.90:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -7.991999999999999,
+          5.784000000000001,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          5.784000000000001,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          7.991999999999999,
+          5.784000000000001,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "atmos-l-0",
+        "role": "overhead_atmos",
+        "label": "Overhead L1",
+        "position": [
+          -4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-r-0",
+        "role": "overhead_atmos",
+        "label": "Overhead R1",
+        "position": [
+          4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-l-1",
+        "role": "overhead_atmos",
+        "label": "Overhead L2",
+        "position": [
+          -4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-r-1",
+        "role": "overhead_atmos",
+        "label": "Overhead R2",
+        "position": [
+          4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-l-2",
+        "role": "overhead_atmos",
+        "label": "Overhead L3",
+        "position": [
+          -4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      },
+      {
+        "id": "atmos-r-2",
+        "role": "overhead_atmos",
+        "label": "Overhead R3",
+        "position": [
+          4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "dolby",
+    "dims": {
+      "label": "Dolby Cinema",
+      "size": "21.0 × 9.0 m",
+      "note": "Ultra-dark 2.39:1 scope masking with overhead surround pods (modelled layout, not certified).",
+      "width": 21,
+      "height": 9,
+      "centerY": 6.336,
+      "curvature": 0.525,
+      "aspectRatio": "2.39:1",
+      "atmos": true,
+      "darkHouse": true,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "Dolby Cinema",
+        "kind": "projection",
+        "center": [
+          0,
+          6.336,
+          -14.15
+        ],
+        "width": 21,
+        "height": 9,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0.525,
+        "aspect_ratio": "2.39:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -7.56,
+          5.256,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          5.256,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          7.56,
+          5.256,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "atmos-l-0",
+        "role": "overhead_atmos",
+        "label": "Overhead L1",
+        "position": [
+          -4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-r-0",
+        "role": "overhead_atmos",
+        "label": "Overhead R1",
+        "position": [
+          4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-l-1",
+        "role": "overhead_atmos",
+        "label": "Overhead L2",
+        "position": [
+          -4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-r-1",
+        "role": "overhead_atmos",
+        "label": "Overhead R2",
+        "position": [
+          4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-l-2",
+        "role": "overhead_atmos",
+        "label": "Overhead L3",
+        "position": [
+          -4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      },
+      {
+        "id": "atmos-r-2",
+        "role": "overhead_atmos",
+        "label": "Overhead R3",
+        "position": [
+          4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "screenx",
+    "dims": {
+      "label": "ScreenX 270°",
+      "size": "23.3 × 9.6 m + side walls",
+      "note": "Corner-to-corner front canvas extending flush along both acoustic side walls.",
+      "width": 23.3,
+      "height": 9.6,
+      "centerY": 6.336,
+      "curvature": 0,
+      "aspectRatio": "2.39:1 + wings",
+      "atmos": true,
+      "darkHouse": true,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "ScreenX 270°",
+        "kind": "projection",
+        "center": [
+          0,
+          6.336,
+          -14.15
+        ],
+        "width": 23.3,
+        "height": 9.6,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0,
+        "aspect_ratio": "2.39:1 + wings"
+      },
+      {
+        "id": "screenx-left",
+        "label": "ScreenX Left",
+        "kind": "projection",
+        "center": [
+          -11.66,
+          6.336,
+          -5.525
+        ],
+        "width": 17.25,
+        "height": 9.6,
+        "normal": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "screenx-right",
+        "label": "ScreenX Right",
+        "kind": "projection",
+        "center": [
+          11.66,
+          6.336,
+          -5.525
+        ],
+        "width": 17.25,
+        "height": 9.6,
+        "normal": [
+          -1,
+          0,
+          0
+        ]
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -8.388,
+          5.184,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          5.184,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          8.388,
+          5.184,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          11.686,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          11.686,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          11.686,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          11.686,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          11.686,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          11.686,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          11.686,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          11.686,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "atmos-l-0",
+        "role": "overhead_atmos",
+        "label": "Overhead L1",
+        "position": [
+          -4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-r-0",
+        "role": "overhead_atmos",
+        "label": "Overhead R1",
+        "position": [
+          4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-l-1",
+        "role": "overhead_atmos",
+        "label": "Overhead L2",
+        "position": [
+          -4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-r-1",
+        "role": "overhead_atmos",
+        "label": "Overhead R2",
+        "position": [
+          4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-l-2",
+        "role": "overhead_atmos",
+        "label": "Overhead L3",
+        "position": [
+          -4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      },
+      {
+        "id": "atmos-r-2",
+        "role": "overhead_atmos",
+        "label": "Overhead R3",
+        "position": [
+          4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "plf",
+    "dims": {
+      "label": "Premium Large Format",
+      "size": "20.6 × 9.8 m",
+      "note": "Oversized curved PLF canvas with wide stadium sightlines and overhead surround array.",
+      "width": 20.6,
+      "height": 9.8,
+      "centerY": 6.6240000000000006,
+      "curvature": 0.6592,
+      "aspectRatio": "2.10:1",
+      "atmos": true,
+      "darkHouse": true,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "Premium Large Format",
+        "kind": "projection",
+        "center": [
+          0,
+          6.6240000000000006,
+          -14.15
+        ],
+        "width": 20.6,
+        "height": 9.8,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0.6592,
+        "aspect_ratio": "2.10:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -7.416,
+          5.448,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          5.448,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          7.416,
+          5.448,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.6,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "atmos-l-0",
+        "role": "overhead_atmos",
+        "label": "Overhead L1",
+        "position": [
+          -4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-r-0",
+        "role": "overhead_atmos",
+        "label": "Overhead R1",
+        "position": [
+          4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-l-1",
+        "role": "overhead_atmos",
+        "label": "Overhead L2",
+        "position": [
+          -4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-r-1",
+        "role": "overhead_atmos",
+        "label": "Overhead R2",
+        "position": [
+          4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-l-2",
+        "role": "overhead_atmos",
+        "label": "Overhead L3",
+        "position": [
+          -4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      },
+      {
+        "id": "atmos-r-2",
+        "role": "overhead_atmos",
+        "label": "Overhead R3",
+        "position": [
+          4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "recliner",
+    "dims": {
+      "label": "Luxury Recliner",
+      "size": "16.8 × 7.6 m",
+      "note": "Generous legroom & footrest lounge geometry with warm low-glare house trim.",
+      "width": 16.8,
+      "height": 7.6,
+      "centerY": 5.7,
+      "curvature": 0.336,
+      "aspectRatio": "2.21:1",
+      "atmos": true,
+      "darkHouse": false,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "Luxury Recliner",
+        "kind": "projection",
+        "center": [
+          0,
+          5.7,
+          -14.15
+        ],
+        "width": 16.8,
+        "height": 7.6,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0.336,
+        "aspect_ratio": "2.21:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -6.048,
+          4.788,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          4.788,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          6.048,
+          4.788,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.3264000000000005,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.3264000000000005,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "atmos-l-0",
+        "role": "overhead_atmos",
+        "label": "Overhead L1",
+        "position": [
+          -4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-r-0",
+        "role": "overhead_atmos",
+        "label": "Overhead R1",
+        "position": [
+          4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-l-1",
+        "role": "overhead_atmos",
+        "label": "Overhead L2",
+        "position": [
+          -4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-r-1",
+        "role": "overhead_atmos",
+        "label": "Overhead R2",
+        "position": [
+          4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-l-2",
+        "role": "overhead_atmos",
+        "label": "Overhead L3",
+        "position": [
+          -4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      },
+      {
+        "id": "atmos-r-2",
+        "role": "overhead_atmos",
+        "label": "Overhead R3",
+        "position": [
+          4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "4dx",
+    "dims": {
+      "label": "4DX Motion",
+      "size": "17.5 × 8.2 m",
+      "note": "Motion-bay seat rows paired with side-wall environmental effect gantries & clear aisles.",
+      "width": 17.5,
+      "height": 8.2,
+      "centerY": 5.9,
+      "curvature": 0.35,
+      "aspectRatio": "2.13:1",
+      "atmos": true,
+      "darkHouse": true,
+      "fxRig": true
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "4DX Motion",
+        "kind": "projection",
+        "center": [
+          0,
+          5.9,
+          -14.15
+        ],
+        "width": 17.5,
+        "height": 8.2,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0.35,
+        "aspect_ratio": "2.13:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -6.3,
+          4.916,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          4.916,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          6.3,
+          4.916,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -3.4650000000000003,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          3.4650000000000003,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "atmos-l-0",
+        "role": "overhead_atmos",
+        "label": "Overhead L1",
+        "position": [
+          -4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-r-0",
+        "role": "overhead_atmos",
+        "label": "Overhead R1",
+        "position": [
+          4.08,
+          13.92,
+          -4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -6
+        ]
+      },
+      {
+        "id": "atmos-l-1",
+        "role": "overhead_atmos",
+        "label": "Overhead L2",
+        "position": [
+          -4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-r-1",
+        "role": "overhead_atmos",
+        "label": "Overhead R2",
+        "position": [
+          4.08,
+          13.92,
+          0
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          -1.2
+        ]
+      },
+      {
+        "id": "atmos-l-2",
+        "role": "overhead_atmos",
+        "label": "Overhead L3",
+        "position": [
+          -4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          -1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      },
+      {
+        "id": "atmos-r-2",
+        "role": "overhead_atmos",
+        "label": "Overhead R3",
+        "position": [
+          4.08,
+          13.92,
+          4.8
+        ],
+        "aim": [
+          1.428,
+          1.8,
+          3.5999999999999996
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  },
+  {
+    "format": "boutique",
+    "dims": {
+      "label": "Boutique / Private",
+      "size": "13.2 × 6.0 m",
+      "note": "Intimate private-screening proportions framed in warm acoustic drapery.",
+      "width": 13.2,
+      "height": 6,
+      "centerY": 5.4,
+      "curvature": 0,
+      "aspectRatio": "2.20:1",
+      "atmos": false,
+      "darkHouse": false,
+      "fxRig": false
+    },
+    "screens": [
+      {
+        "id": "screen-1",
+        "label": "Boutique / Private",
+        "kind": "projection",
+        "center": [
+          0,
+          5.4,
+          -14.15
+        ],
+        "width": 13.2,
+        "height": 6,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "curvature": 0,
+        "aspect_ratio": "2.20:1"
+      }
+    ],
+    "acousticFixtures": [
+      {
+        "id": "front-left",
+        "role": "front_lcr",
+        "label": "Front L",
+        "position": [
+          -4.752,
+          4.680000000000001,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-center",
+        "role": "front_lcr",
+        "label": "Front C",
+        "position": [
+          0,
+          4.680000000000001,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "front-right",
+        "role": "front_lcr",
+        "label": "Front R",
+        "position": [
+          4.752,
+          4.680000000000001,
+          -14.530000000000001
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-left",
+        "role": "subwoofer",
+        "label": "Sub L",
+        "position": [
+          -2.6136,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "sub-right",
+        "role": "subwoofer",
+        "label": "Sub R",
+        "position": [
+          2.6136,
+          0.42,
+          -13.57
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "surr-l-0",
+        "role": "side_surround",
+        "label": "Side L1",
+        "position": [
+          -11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-r-0",
+        "role": "side_surround",
+        "label": "Side R1",
+        "position": [
+          11.42,
+          6.336,
+          -10.75
+        ],
+        "aim": [
+          0,
+          2.2,
+          -10.75
+        ]
+      },
+      {
+        "id": "surr-l-1",
+        "role": "side_surround",
+        "label": "Side L2",
+        "position": [
+          -11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-r-1",
+        "role": "side_surround",
+        "label": "Side R2",
+        "position": [
+          11.42,
+          6.336,
+          -5.15
+        ],
+        "aim": [
+          0,
+          2.2,
+          -5.15
+        ]
+      },
+      {
+        "id": "surr-l-2",
+        "role": "side_surround",
+        "label": "Side L3",
+        "position": [
+          -11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-r-2",
+        "role": "side_surround",
+        "label": "Side R3",
+        "position": [
+          11.42,
+          6.336,
+          0.4499999999999993
+        ],
+        "aim": [
+          0,
+          2.2,
+          0.4499999999999993
+        ]
+      },
+      {
+        "id": "surr-l-3",
+        "role": "side_surround",
+        "label": "Side L4",
+        "position": [
+          -11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "surr-r-3",
+        "role": "side_surround",
+        "label": "Side R4",
+        "position": [
+          11.42,
+          6.336,
+          6.049999999999997
+        ],
+        "aim": [
+          0,
+          2.2,
+          6.049999999999997
+        ]
+      },
+      {
+        "id": "rear-l",
+        "role": "rear_surround",
+        "label": "Rear Surr L",
+        "position": [
+          -5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "id": "rear-r",
+        "role": "rear_surround",
+        "label": "Rear Surr R",
+        "position": [
+          5.5200000000000005,
+          6.6240000000000006,
+          14.58
+        ],
+        "aim": [
+          0,
+          3.5,
+          0
+        ]
+      }
+    ],
+    "enclosure": {
+      "shape": "rect",
+      "half_width": 12,
+      "half_depth": 15,
+      "wall_height": 13.8,
+      "roof": true,
+      "roof_height": 14.4,
+      "shell_color": "#161a22"
+    },
+    "source": "frontend/src/venue-engine/cinemaFormats.ts + standard reference config",
+    "seat_geometry_unchanged": true
+  }
+]

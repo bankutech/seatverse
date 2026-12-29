@@ -1,0 +1,232 @@
+[
+  {
+    "source": "seats/seat_accessible_lod0.blend",
+    "file": "seats/seat_accessible_lod0.glb",
+    "bytes": 2081396
+  },
+  {
+    "source": "seats/seat_accessible_lod1.blend",
+    "file": "seats/seat_accessible_lod1.glb",
+    "bytes": 2058332
+  },
+  {
+    "source": "seats/seat_concert_lod0.blend",
+    "file": "seats/seat_concert_lod0.glb",
+    "bytes": 2290220
+  },
+  {
+    "source": "seats/seat_concert_lod1.blend",
+    "file": "seats/seat_concert_lod1.glb",
+    "bytes": 2066580
+  },
+  {
+    "source": "seats/seat_premium_lod0.blend",
+    "file": "seats/seat_premium_lod0.glb",
+    "bytes": 2303492
+  },
+  {
+    "source": "seats/seat_premium_lod1.blend",
+    "file": "seats/seat_premium_lod1.glb",
+    "bytes": 2069804
+  },
+  {
+    "source": "seats/seat_recliner_lod0.blend",
+    "file": "seats/seat_recliner_lod0.glb",
+    "bytes": 2294956
+  },
+  {
+    "source": "seats/seat_recliner_lod1.blend",
+    "file": "seats/seat_recliner_lod1.glb",
+    "bytes": 2039436
+  },
+  {
+    "source": "seats/seat_standard_lod0.blend",
+    "file": "seats/seat_standard_lod0.glb",
+    "bytes": 2290620
+  },
+  {
+    "source": "seats/seat_standard_lod1.blend",
+    "file": "seats/seat_standard_lod1.glb",
+    "bytes": 2066336
+  },
+  {
+    "source": "seats/seat_theatre_lod0.blend",
+    "file": "seats/seat_theatre_lod0.glb",
+    "bytes": 2315888
+  },
+  {
+    "source": "seats/seat_theatre_lod1.blend",
+    "file": "seats/seat_theatre_lod1.glb",
+    "bytes": 2073300
+  },
+  {
+    "source": "seats/seat_transfer_lod0.blend",
+    "file": "seats/seat_transfer_lod0.glb",
+    "bytes": 2252700
+  },
+  {
+    "source": "seats/seat_transfer_lod1.blend",
+    "file": "seats/seat_transfer_lod1.glb",
+    "bytes": 2053388
+  },
+  {
+    "source": "seats/seat_vip_lod0.blend",
+    "file": "seats/seat_vip_lod0.glb",
+    "bytes": 2307712
+  },
+  {
+    "source": "seats/seat_vip_lod1.blend",
+    "file": "seats/seat_vip_lod1.glb",
+    "bytes": 2042364
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_acoustic_panel.glb",
+    "bytes": 3397908
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_aisle_light.glb",
+    "bytes": 38988
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_ceiling_baffle.glb",
+    "bytes": 2056140
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_exit_door.glb",
+    "bytes": 1456872
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_lobby_reception_counter.glb",
+    "bytes": 1759884
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_projector.glb",
+    "bytes": 146328
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_queue_stanchion.glb",
+    "bytes": 59216
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/part_SV_FIXTURE_surround_speaker.glb",
+    "bytes": 39304
+  },
+  {
+    "source": "fixtures/SeatVerse_fixture_asset_library.blend",
+    "file": "fixtures/SeatVerse_fixture_asset_library.glb",
+    "bytes": 4250424
+  },
+  {
+    "source": "screens/4dx_screen_module.blend",
+    "file": "screens/4dx_screen_module.glb",
+    "bytes": 2518264
+  },
+  {
+    "source": "screens/boutique_screen_module.blend",
+    "file": "screens/boutique_screen_module.glb",
+    "bytes": 3184760
+  },
+  {
+    "source": "screens/dolby_screen_module.blend",
+    "file": "screens/dolby_screen_module.glb",
+    "bytes": 1284760
+  },
+  {
+    "source": "screens/imax_screen_module.blend",
+    "file": "screens/imax_screen_module.glb",
+    "bytes": 1284784
+  },
+  {
+    "source": "screens/plf_screen_module.blend",
+    "file": "screens/plf_screen_module.glb",
+    "bytes": 1284804
+  },
+  {
+    "source": "screens/recliner_screen_module.blend",
+    "file": "screens/recliner_screen_module.glb",
+    "bytes": 1284776
+  },
+  {
+    "source": "screens/screenx_screen_module.blend",
+    "file": "screens/screenx_screen_module.glb",
+    "bytes": 1154844
+  },
+  {
+    "source": "screens/SeatVerse_8_Format_Switch_DEMO.blend",
+    "file": "screens/SeatVerse_8_Format_Switch_DEMO.glb",
+    "bytes": 19525556
+  },
+  {
+    "source": "screens/standard_screen_module.blend",
+    "file": "screens/standard_screen_module.glb",
+    "bytes": 921468
+  },
+  {
+    "source": "auditoriums/4dx_reference_auditorium.blend",
+    "file": "architecture/4dx.glb",
+    "bytes": 8983188
+  },
+  {
+    "source": "auditoriums/4dx_reference_auditorium.blend",
+    "file": "auditoriums/4dx_reference_auditorium.glb",
+    "bytes": 11612132
+  },
+  {
+    "source": "auditoriums/dolby_reference_auditorium.blend",
+    "file": "architecture/dolby.glb",
+    "bytes": 10231376
+  },
+  {
+    "source": "auditoriums/dolby_reference_auditorium.blend",
+    "file": "auditoriums/dolby_reference_auditorium.glb",
+    "bytes": 13220116
+  },
+  {
+    "source": "auditoriums/imax_reference_auditorium.blend",
+    "file": "architecture/imax.glb",
+    "bytes": 10639092
+  },
+  {
+    "source": "auditoriums/imax_reference_auditorium.blend",
+    "file": "auditoriums/imax_reference_auditorium.glb",
+    "bytes": 11647220
+  },
+  {
+    "source": "auditoriums/recliner_reference_auditorium.blend",
+    "file": "architecture/recliner.glb",
+    "bytes": 8097256
+  },
+  {
+    "source": "auditoriums/recliner_reference_auditorium.blend",
+    "file": "auditoriums/recliner_reference_auditorium.glb",
+    "bytes": 10872200
+  },
+  {
+    "source": "auditoriums/screenx_reference_auditorium.blend",
+    "file": "architecture/screenx.glb",
+    "bytes": 9012164
+  },
+  {
+    "source": "auditoriums/screenx_reference_auditorium.blend",
+    "file": "auditoriums/screenx_reference_auditorium.glb",
+    "bytes": 10004328
+  },
+  {
+    "source": "auditoriums/standard_reference_auditorium.blend",
+    "file": "architecture/standard.glb",
+    "bytes": 10019304
+  },
+  {
+    "source": "auditoriums/standard_reference_auditorium.blend",
+    "file": "auditoriums/standard_reference_auditorium.glb",
+    "bytes": 11018004
+  }
+]

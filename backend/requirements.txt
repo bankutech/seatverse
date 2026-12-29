@@ -1,0 +1,12 @@
+fastapi>=0.120
+uvicorn>=0.38
+sqlalchemy>=2.0.44
+pg8000>=1.31
+pydantic>=2.12
+pydantic-settings>=2.12
+PyJWT>=2.10
+email-validator>=2.3
+alembic>=1.16
+pytest>=8.4
+httpx>=0.28
+websockets>=15.0

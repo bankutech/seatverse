@@ -1,0 +1,416 @@
+[
+  {
+    "file": "architecture/4dx.glb",
+    "bytes": 8983188,
+    "meshes": 314,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "architecture/dolby.glb",
+    "bytes": 10231376,
+    "meshes": 387,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "architecture/imax.glb",
+    "bytes": 10639092,
+    "meshes": 412,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "architecture/recliner.glb",
+    "bytes": 8097256,
+    "meshes": 266,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "architecture/screenx.glb",
+    "bytes": 9012164,
+    "meshes": 329,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "architecture/standard.glb",
+    "bytes": 10019304,
+    "meshes": 383,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "auditoriums/4dx_reference_auditorium.glb",
+    "bytes": 11687264,
+    "meshes": 326,
+    "seatAnchors": 136,
+    "maxErrorMetres": 2.3145029236350773e-07,
+    "cameras": 5,
+    "animations": 0
+  },
+  {
+    "file": "auditoriums/dolby_reference_auditorium.glb",
+    "bytes": 13335392,
+    "meshes": 405,
+    "seatAnchors": 240,
+    "maxErrorMetres": 4.3494240719403963e-07,
+    "cameras": 5,
+    "animations": 0
+  },
+  {
+    "file": "auditoriums/imax_reference_auditorium.glb",
+    "bytes": 11757532,
+    "meshes": 430,
+    "seatAnchors": 298,
+    "maxErrorMetres": 5.002928566291116e-07,
+    "cameras": 5,
+    "animations": 0
+  },
+  {
+    "file": "auditoriums/recliner_reference_auditorium.glb",
+    "bytes": 10963964,
+    "meshes": 283,
+    "seatAnchors": 120,
+    "maxErrorMetres": 2.4574468059178387e-07,
+    "cameras": 5,
+    "animations": 0
+  },
+  {
+    "file": "auditoriums/screenx_reference_auditorium.glb",
+    "bytes": 10114632,
+    "meshes": 347,
+    "seatAnchors": 274,
+    "maxErrorMetres": 4.848756344117715e-07,
+    "cameras": 5,
+    "animations": 0
+  },
+  {
+    "file": "auditoriums/standard_reference_auditorium.glb",
+    "bytes": 11128320,
+    "meshes": 401,
+    "seatAnchors": 284,
+    "maxErrorMetres": 4.1361329006953053e-07,
+    "cameras": 5,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_acoustic_panel.glb",
+    "bytes": 3397908,
+    "meshes": 2,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_aisle_light.glb",
+    "bytes": 38988,
+    "meshes": 2,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_ceiling_baffle.glb",
+    "bytes": 2056140,
+    "meshes": 2,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_exit_door.glb",
+    "bytes": 1456872,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_lobby_reception_counter.glb",
+    "bytes": 1759884,
+    "meshes": 24,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_projector.glb",
+    "bytes": 146328,
+    "meshes": 8,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_queue_stanchion.glb",
+    "bytes": 59216,
+    "meshes": 3,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/part_SV_FIXTURE_surround_speaker.glb",
+    "bytes": 39304,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "fixtures/SeatVerse_fixture_asset_library.glb",
+    "bytes": 4250424,
+    "meshes": 51,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/4dx_screen_module.glb",
+    "bytes": 2518264,
+    "meshes": 119,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/boutique_screen_module.glb",
+    "bytes": 3184760,
+    "meshes": 51,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/dolby_screen_module.glb",
+    "bytes": 1284760,
+    "meshes": 49,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/imax_screen_module.glb",
+    "bytes": 1284784,
+    "meshes": 49,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/plf_screen_module.glb",
+    "bytes": 1284804,
+    "meshes": 49,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/recliner_screen_module.glb",
+    "bytes": 1284776,
+    "meshes": 49,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/screenx_screen_module.glb",
+    "bytes": 1154844,
+    "meshes": 53,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "screens/SeatVerse_8_Format_Switch_DEMO.glb",
+    "bytes": 19638876,
+    "meshes": 847,
+    "seatAnchors": 284,
+    "maxErrorMetres": 4.1361329006953053e-07,
+    "cameras": 5,
+    "animations": 1
+  },
+  {
+    "file": "screens/standard_screen_module.glb",
+    "bytes": 921468,
+    "meshes": 37,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_accessible_lod0.glb",
+    "bytes": 2088136,
+    "meshes": 5,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_accessible_lod1.glb",
+    "bytes": 2062188,
+    "meshes": 5,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_concert_lod0.glb",
+    "bytes": 2325232,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_concert_lod1.glb",
+    "bytes": 2069284,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_premium_lod0.glb",
+    "bytes": 2343624,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_premium_lod1.glb",
+    "bytes": 2073916,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_recliner_lod0.glb",
+    "bytes": 2334992,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_recliner_lod1.glb",
+    "bytes": 2043612,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_standard_lod0.glb",
+    "bytes": 2325696,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_standard_lod1.glb",
+    "bytes": 2069040,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_theatre_lod0.glb",
+    "bytes": 2350964,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_theatre_lod1.glb",
+    "bytes": 2076004,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_transfer_lod0.glb",
+    "bytes": 2287776,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_transfer_lod1.glb",
+    "bytes": 2056096,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_vip_lod0.glb",
+    "bytes": 2352680,
+    "meshes": 6,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  },
+  {
+    "file": "seats/seat_vip_lod1.glb",
+    "bytes": 2047884,
+    "meshes": 4,
+    "seatAnchors": 0,
+    "maxErrorMetres": 0,
+    "cameras": 0,
+    "animations": 0
+  }
+]

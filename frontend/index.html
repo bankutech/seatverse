@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#09090b" />
+    <meta
+      name="description"
+      content="SeatVerse 3D: explore venues in interactive 3D, pick a seat and see the stage from that exact seat before you buy."
+    />
+    <meta property="og:title" content="SeatVerse 3D — See the view before you buy the seat" />
+    <meta
+      property="og:description"
+      content="Walk a venue in 3D, sit in any seat at eye height and look at the stage before you pay."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>SeatVerse 3D — See the view before you buy the seat</title>
+    <style>
+      /* First paint: shown before any JavaScript or font file arrives. */
+      html,
+      body {
+        margin: 0;
+        background: #09090b;
+        color: #fafafa;
+      }
+      #sv-boot {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background: #09090b;
+        transition: opacity 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), visibility 0.35s;
+        font-family: "Instrument Sans Variable", "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      #sv-boot.is-done {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .sv-boot-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 24px;
+        text-align: center;
+      }
+      .sv-boot-mark {
+        width: 68px;
+        height: 68px;
+        overflow: visible;
+      }
+      .sv-boot-mark path {
+        fill: none;
+        stroke: #fafafa;
+        stroke-width: 1.9;
+        stroke-linecap: round;
+        stroke-dasharray: 70;
+        stroke-dashoffset: 70;
+        animation: sv-boot-arc 1.25s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+      }
+      .sv-boot-mark path:nth-of-type(2) {
+        animation-delay: 0.14s;
+      }
+      .sv-boot-mark path:nth-of-type(3) {
+        animation-delay: 0.28s;
+      }
+      .sv-boot-mark circle {
+        fill: #3b82f6;
+        transform-origin: 16px 7.4px;
+        animation: sv-boot-lamp 2.2s ease-in-out infinite;
+      }
+      .sv-boot-word {
+        margin: 0;
+        font-family: "Instrument Sans Variable", "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-weight: 700;
+        font-size: 1.65rem;
+        letter-spacing: -0.025em;
+        line-height: 1;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .sv-boot-word em {
+        font-style: normal;
+        font-family: "Instrument Sans Variable", "Instrument Sans", sans-serif;
+        font-weight: 600;
+        font-size: 0.68rem;
+        letter-spacing: 0.06em;
+        color: #60a5fa;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 5px;
+        padding: 2px 6px;
+      }
+      .sv-boot-rail {
+        position: relative;
+        width: 160px;
+        height: 2px;
+        border-radius: 999px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .sv-boot-rail span {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 42%;
+        height: 100%;
+        background: linear-gradient(90deg, rgba(59, 130, 246, 0), #3b82f6 55%, #60a5fa);
+        animation: sv-boot-sweep 1.5s cubic-bezier(0.45, 0.05, 0.35, 1) infinite;
+      }
+      .sv-boot-note {
+        margin: 0;
+        font-size: 0.8rem;
+        color: #a1a1aa;
+        letter-spacing: 0.01em;
+      }
+      @keyframes sv-boot-arc {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      @keyframes sv-boot-lamp {
+        0%,
+        100% {
+          opacity: 0.55;
+          transform: scale(0.86);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.12);
+        }
+      }
+      @keyframes sv-boot-sweep {
+        0% {
+          transform: translateX(-110%);
+        }
+        100% {
+          transform: translateX(250%);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sv-boot-mark path {
+          animation: none;
+          stroke-dashoffset: 0;
+        }
+        .sv-boot-mark circle,
+        .sv-boot-rail span {
+          animation: none;
+        }
+        .sv-boot-rail span {
+          width: 100%;
+          opacity: 0.6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="sv-boot" role="status" aria-live="polite" aria-label="Loading SeatVerse 3D">
+      <div class="sv-boot-inner">
+        <svg class="sv-boot-mark" viewBox="-2 -4 36 36" aria-hidden="true" focusable="false">
+          <circle cx="16" cy="7.4" r="2.7" />
+          <path d="M6.4 15.2a10.4 10.4 0 0 0 19.2 0" />
+          <path d="M2.6 18.6a15.8 15.8 0 0 0 26.8 0" stroke-opacity="0.55" />
+          <path d="M-1 23.6a21 21 0 0 0 34 0" stroke-opacity="0.26" />
+        </svg>
+        <p class="sv-boot-word">SeatVerse <em>3D</em></p>
+        <div class="sv-boot-rail" aria-hidden="true"><span></span></div>
+        <p class="sv-boot-note">Loading 3D preview</p>
+      </div>
+    </div>
+    <noscript>
+      <div style="position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; padding: 24px; background: #080d10; color: #ece7dc; font-family: system-ui, sans-serif; text-align: center">
+        <div>
+          <p style="font-size: 1.3rem; font-weight: 700; margin: 0 0 8px">SeatVerse 3D needs JavaScript</p>
+          <p style="margin: 0; color: #94a2a5">The venue explorer renders in 3D inside your browser. Turn on JavaScript and reload this page.</p>
+        </div>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

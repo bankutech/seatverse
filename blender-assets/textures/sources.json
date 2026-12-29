@@ -1,0 +1,142 @@
+[
+  {
+    "asset_id": "brushed_concrete",
+    "map": "Diffuse",
+    "file": "brushed_concrete_diffuse.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_diff_1k.jpg",
+    "md5": "731d450cd11906e926adeb2d5caa29f9",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/brushed_concrete"
+  },
+  {
+    "asset_id": "brushed_concrete",
+    "map": "Rough",
+    "file": "brushed_concrete_rough.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_rough_1k.jpg",
+    "md5": "e72fc05f68ea0a997a215d9701b16b2e",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/brushed_concrete"
+  },
+  {
+    "asset_id": "brushed_concrete",
+    "map": "nor_gl",
+    "file": "brushed_concrete_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_nor_gl_1k.jpg",
+    "md5": "fc8c03e505d0f2acb932dde6deae557a",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/brushed_concrete"
+  },
+  {
+    "asset_id": "wood_floor",
+    "map": "Diffuse",
+    "file": "wood_floor_diffuse.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+    "md5": "b7e927d2bf2f8f103820ff3890c8407c",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/wood_floor"
+  },
+  {
+    "asset_id": "wood_floor",
+    "map": "Rough",
+    "file": "wood_floor_rough.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_rough_1k.jpg",
+    "md5": "36146634f1dbd1bc30cd071857584c10",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/wood_floor"
+  },
+  {
+    "asset_id": "wood_floor",
+    "map": "nor_gl",
+    "file": "wood_floor_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_nor_gl_1k.jpg",
+    "md5": "620f174d2c09b579c5d02d37b2106668",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/wood_floor"
+  },
+  {
+    "asset_id": "fabric_leather_01",
+    "map": "Diffuse",
+    "file": "fabric_leather_01_diffuse.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_diff_1k.jpg",
+    "md5": "54ef2a19a00d35a9cd374e419fb75912",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/fabric_leather_01"
+  },
+  {
+    "asset_id": "fabric_leather_01",
+    "map": "Rough",
+    "file": "fabric_leather_01_rough.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_rough_1k.jpg",
+    "md5": "8984afb0139f961a4a05d58f3c9403df",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/fabric_leather_01"
+  },
+  {
+    "asset_id": "fabric_leather_01",
+    "map": "nor_gl",
+    "file": "fabric_leather_01_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_nor_gl_1k.jpg",
+    "md5": "1846424108d23c79a3e46a3e5fd3c6bc",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/fabric_leather_01"
+  },
+  {
+    "asset_id": "fabric_pattern_05",
+    "map": "Rough",
+    "file": "fabric_pattern_05_rough.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_05/fabric_pattern_05_rough_1k.jpg",
+    "md5": "94f4531e69392685b4fe74fba3a2da48",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/fabric_pattern_05"
+  },
+  {
+    "asset_id": "fabric_pattern_05",
+    "map": "nor_gl",
+    "file": "fabric_pattern_05_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_05/fabric_pattern_05_nor_gl_1k.jpg",
+    "md5": "9cf8fe9343eb29021eb0bf9faf174e0c",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/fabric_pattern_05"
+  },
+  {
+    "asset_id": "metal_plate",
+    "map": "Diffuse",
+    "file": "metal_plate_diffuse.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+    "md5": "bd9daf4c04046ca392a38b8df955ed26",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/metal_plate"
+  },
+  {
+    "asset_id": "metal_plate",
+    "map": "Rough",
+    "file": "metal_plate_rough.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_rough_1k.jpg",
+    "md5": "6e1c8672d804b90546a23db621515b16",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/metal_plate"
+  },
+  {
+    "asset_id": "metal_plate",
+    "map": "nor_gl",
+    "file": "metal_plate_nor_gl.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+    "md5": "d379e66130ad6ccff217ac9b13de935d",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset_page": "https://polyhaven.com/a/metal_plate"
+  }
+]

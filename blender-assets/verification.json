@@ -1,0 +1,146 @@
+{
+  "reference_room_count": 6,
+  "total_reference_seats": 1352,
+  "expected_total": 1352,
+  "room_checks": [
+    {
+      "room": "standard",
+      "seats": 284,
+      "expected": 284,
+      "max_position_error_m": 4.1361329006953053e-07,
+      "max_yaw_error_rad": 1.0643005365906788e-07,
+      "max_width_scale_error": 0,
+      "seat_pov_cameras": 4,
+      "missing_textures": 0
+    },
+    {
+      "room": "imax",
+      "seats": 298,
+      "expected": 298,
+      "max_position_error_m": 5.002928566291116e-07,
+      "max_yaw_error_rad": 1.0643005365906788e-07,
+      "max_width_scale_error": 0,
+      "seat_pov_cameras": 4,
+      "missing_textures": 0
+    },
+    {
+      "room": "dolby",
+      "seats": 240,
+      "expected": 240,
+      "max_position_error_m": 4.3494240719403963e-07,
+      "max_yaw_error_rad": 1.0643005365906788e-07,
+      "max_width_scale_error": 0,
+      "seat_pov_cameras": 4,
+      "missing_textures": 0
+    },
+    {
+      "room": "recliner",
+      "seats": 120,
+      "expected": 120,
+      "max_position_error_m": 2.4574468059178387e-07,
+      "max_yaw_error_rad": 1.0643005365906788e-07,
+      "max_width_scale_error": 0,
+      "seat_pov_cameras": 4,
+      "missing_textures": 0
+    },
+    {
+      "room": "4dx",
+      "seats": 136,
+      "expected": 136,
+      "max_position_error_m": 2.3145029236350773e-07,
+      "max_yaw_error_rad": 1.0643005365906788e-07,
+      "max_width_scale_error": 0,
+      "seat_pov_cameras": 4,
+      "missing_textures": 0
+    },
+    {
+      "room": "screenx",
+      "seats": 274,
+      "expected": 274,
+      "max_position_error_m": 4.848756344117715e-07,
+      "max_yaw_error_rad": 1.0643005365906788e-07,
+      "max_width_scale_error": 0,
+      "seat_pov_cameras": 4,
+      "missing_textures": 0
+    }
+  ],
+  "seat_blend_files": 16,
+  "seat_files": [
+    {
+      "file": "seat_accessible_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_accessible_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_concert_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_concert_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_premium_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_premium_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_recliner_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_recliner_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_standard_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_standard_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_theatre_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_theatre_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_transfer_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_transfer_lod1.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_vip_lod0.blend",
+      "marked_collections": 1
+    },
+    {
+      "file": "seat_vip_lod1.blend",
+      "marked_collections": 1
+    }
+  ],
+  "fixture_collections": [
+    "SV_FIXTURE_surround_speaker",
+    "SV_FIXTURE_queue_stanchion",
+    "SV_FIXTURE_projector",
+    "SV_FIXTURE_lobby_reception_counter",
+    "SV_FIXTURE_exit_door",
+    "SV_FIXTURE_ceiling_baffle",
+    "SV_FIXTURE_aisle_light",
+    "SV_FIXTURE_acoustic_panel"
+  ],
+  "errors": [],
+  "note": "Static Blender verification only; real browser integration, LOD performance, accessibility/safety certification and venue survey not performed."
+}

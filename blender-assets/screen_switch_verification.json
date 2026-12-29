@@ -1,0 +1,98 @@
+{
+  "format_modules": 8,
+  "fixed_reference_seats": 284,
+  "frame_checks": [
+    {
+      "frame": 1,
+      "format": "standard",
+      "visible_format_collections": [
+        "SV_FORMAT_STANDARD"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 16,
+      "height_m": 7.4
+    },
+    {
+      "frame": 61,
+      "format": "imax",
+      "visible_format_collections": [
+        "SV_FORMAT_IMAX"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 22.2,
+      "height_m": 11.8
+    },
+    {
+      "frame": 121,
+      "format": "dolby",
+      "visible_format_collections": [
+        "SV_FORMAT_DOLBY"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 21,
+      "height_m": 9
+    },
+    {
+      "frame": 181,
+      "format": "screenx",
+      "visible_format_collections": [
+        "SV_FORMAT_SCREENX"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 3,
+      "width_m": 23.3,
+      "height_m": 9.6
+    },
+    {
+      "frame": 241,
+      "format": "plf",
+      "visible_format_collections": [
+        "SV_FORMAT_PLF"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 20.6,
+      "height_m": 9.8
+    },
+    {
+      "frame": 301,
+      "format": "recliner",
+      "visible_format_collections": [
+        "SV_FORMAT_RECLINER"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 16.8,
+      "height_m": 7.6
+    },
+    {
+      "frame": 361,
+      "format": "4dx",
+      "visible_format_collections": [
+        "SV_FORMAT_4DX"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 17.5,
+      "height_m": 8.2
+    },
+    {
+      "frame": 421,
+      "format": "boutique",
+      "visible_format_collections": [
+        "SV_FORMAT_BOUTIQUE"
+      ],
+      "reference_seat_count": 284,
+      "screen_count": 1,
+      "width_m": 13.2,
+      "height_m": 6
+    }
+  ],
+  "missing_textures": [],
+  "errors": [],
+  "reference_only": true,
+  "scope": "Visual format swapping in Blender. Not a live game code integration or certified branded cinema format."
+}

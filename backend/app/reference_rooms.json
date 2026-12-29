@@ -1,0 +1,882 @@
+[
+  {
+    "key": "standard",
+    "label": "Standard Multiplex",
+    "summary": "24×30 m enclosed auditorium, 16.0×7.4 m framed screen, 284 seats across 3 blocks.",
+    "config": {
+      "schema_version": "1.0",
+      "type": "cinema",
+      "units": "meters",
+      "dimensions": {
+        "width": 24,
+        "depth": 30,
+        "height": 14.4
+      },
+      "screens": [
+        {
+          "id": "screen-1",
+          "label": "Standard Multiplex",
+          "kind": "projection",
+          "center": [
+            0,
+            5.8,
+            -14.15
+          ],
+          "width": 16,
+          "height": 7.4,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "curvature": 0,
+          "aspect_ratio": "2.16:1"
+        }
+      ],
+      "levels": [
+        {
+          "id": "stalls",
+          "name": "Auditorium",
+          "elevation": 0.35,
+          "sections": [
+            {
+              "code": "L",
+              "name": "Left block",
+              "tier": "standard",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  -7.69,
+                  -5
+                ],
+                "angle": 0
+              },
+              "rows": 12,
+              "seats_per_row": 6,
+              "aisles_after": [],
+              "seat_pitch": 0.78,
+              "row_depth": 1.15,
+              "row_rise": 0.38,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 12,
+                  "ordinals": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "C",
+              "name": "Centre block",
+              "tier": "premium",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  0,
+                  -5.4
+                ],
+                "angle": 0
+              },
+              "rows": 14,
+              "seats_per_row": 10,
+              "aisles_after": [],
+              "seat_pitch": 0.78,
+              "row_depth": 1.15,
+              "row_rise": 0.38,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 14,
+                  "ordinals": [
+                    1,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "R",
+              "name": "Right block",
+              "tier": "standard",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  7.69,
+                  -5
+                ],
+                "angle": 0
+              },
+              "rows": 12,
+              "seats_per_row": 6,
+              "aisles_after": [],
+              "seat_pitch": 0.78,
+              "row_depth": 1.15,
+              "row_rise": 0.38,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 12,
+                  "ordinals": [
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "obstructions": [],
+      "enclosure": {
+        "shape": "rect",
+        "half_width": 12,
+        "half_depth": 15,
+        "wall_height": 13.8,
+        "roof": true,
+        "roof_height": 14.4,
+        "shell_color": "#161a22"
+      },
+      "notes": "24×30 m enclosed auditorium, 16.0×7.4 m framed screen, 284 seats across 3 blocks."
+    }
+  },
+  {
+    "key": "imax",
+    "label": "IMAX-Style Steep Stadium",
+    "summary": "26×32 m towering hall, curved 23.0×12.2 m 1.89:1 canvas, steep stadium rake.",
+    "config": {
+      "schema_version": "1.0",
+      "type": "cinema",
+      "units": "meters",
+      "dimensions": {
+        "width": 26,
+        "depth": 32,
+        "height": 16
+      },
+      "screens": [
+        {
+          "id": "screen-1",
+          "label": "IMAX-Style Steep Stadium",
+          "kind": "projection",
+          "center": [
+            0,
+            7.8,
+            -15.15
+          ],
+          "width": 23,
+          "height": 12.2,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "curvature": 0.95,
+          "aspect_ratio": "1.89:1"
+        }
+      ],
+      "levels": [
+        {
+          "id": "stalls",
+          "name": "Auditorium",
+          "elevation": 0.35,
+          "sections": [
+            {
+              "code": "L",
+              "name": "Left block",
+              "tier": "standard",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  -8.25,
+                  -5.359999999999999
+                ],
+                "angle": 0
+              },
+              "rows": 12,
+              "seats_per_row": 6,
+              "aisles_after": [],
+              "seat_pitch": 0.8,
+              "row_depth": 1.18,
+              "row_rise": 0.46,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 12,
+                  "ordinals": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "C",
+              "name": "Centre block",
+              "tier": "premium",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  0,
+                  -5.76
+                ],
+                "angle": 0
+              },
+              "rows": 14,
+              "seats_per_row": 11,
+              "aisles_after": [],
+              "seat_pitch": 0.8,
+              "row_depth": 1.18,
+              "row_rise": 0.46,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 14,
+                  "ordinals": [
+                    1,
+                    11
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "R",
+              "name": "Right block",
+              "tier": "standard",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  8.25,
+                  -5.359999999999999
+                ],
+                "angle": 0
+              },
+              "rows": 12,
+              "seats_per_row": 6,
+              "aisles_after": [],
+              "seat_pitch": 0.8,
+              "row_depth": 1.18,
+              "row_rise": 0.46,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 12,
+                  "ordinals": [
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "obstructions": [],
+      "enclosure": {
+        "shape": "rect",
+        "half_width": 13,
+        "half_depth": 16,
+        "wall_height": 15.4,
+        "roof": true,
+        "roof_height": 16,
+        "shell_color": "#161a22"
+      },
+      "notes": "26×32 m towering hall, curved 23.0×12.2 m 1.89:1 canvas, steep stadium rake."
+    }
+  },
+  {
+    "key": "dolby",
+    "label": "Dolby-Style Scope Hall",
+    "summary": "25×31 m matte dark enclosure, curved 21.6×9.0 m 2.39:1 screen, Atmos pods.",
+    "config": {
+      "schema_version": "1.0",
+      "type": "cinema",
+      "units": "meters",
+      "dimensions": {
+        "width": 25,
+        "depth": 31,
+        "height": 14.4
+      },
+      "screens": [
+        {
+          "id": "screen-1",
+          "label": "Dolby-Style Scope Hall",
+          "kind": "projection",
+          "center": [
+            0,
+            6.3,
+            -14.65
+          ],
+          "width": 21.6,
+          "height": 9,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "curvature": 0.5,
+          "aspect_ratio": "2.39:1"
+        }
+      ],
+      "levels": [
+        {
+          "id": "stalls",
+          "name": "Auditorium",
+          "elevation": 0.35,
+          "sections": [
+            {
+              "code": "L",
+              "name": "Left block",
+              "tier": "premium",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  -7.6,
+                  -5.18
+                ],
+                "angle": 0
+              },
+              "rows": 11,
+              "seats_per_row": 5,
+              "aisles_after": [],
+              "seat_pitch": 0.82,
+              "row_depth": 1.24,
+              "row_rise": 0.4,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 11,
+                  "ordinals": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "C",
+              "name": "Centre block",
+              "tier": "recliner",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  0,
+                  -5.58
+                ],
+                "angle": 0
+              },
+              "rows": 13,
+              "seats_per_row": 10,
+              "aisles_after": [],
+              "seat_pitch": 0.82,
+              "row_depth": 1.24,
+              "row_rise": 0.4,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 13,
+                  "ordinals": [
+                    1,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "R",
+              "name": "Right block",
+              "tier": "premium",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  7.6,
+                  -5.18
+                ],
+                "angle": 0
+              },
+              "rows": 11,
+              "seats_per_row": 5,
+              "aisles_after": [],
+              "seat_pitch": 0.82,
+              "row_depth": 1.24,
+              "row_rise": 0.4,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 11,
+                  "ordinals": [
+                    5
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "obstructions": [],
+      "enclosure": {
+        "shape": "rect",
+        "half_width": 12.5,
+        "half_depth": 15.5,
+        "wall_height": 13.8,
+        "roof": true,
+        "roof_height": 14.4,
+        "shell_color": "#161a22"
+      },
+      "notes": "25×31 m matte dark enclosure, curved 21.6×9.0 m 2.39:1 screen, Atmos pods."
+    }
+  },
+  {
+    "key": "recliner",
+    "label": "Luxury Recliner Lounge",
+    "summary": "22×28 m wide-pitch VIP leather recliner lounge with 1.50 m row depth & footrests.",
+    "config": {
+      "schema_version": "1.0",
+      "type": "cinema",
+      "units": "meters",
+      "dimensions": {
+        "width": 22,
+        "depth": 28,
+        "height": 11.8
+      },
+      "screens": [
+        {
+          "id": "screen-1",
+          "label": "Luxury Recliner Lounge",
+          "kind": "projection",
+          "center": [
+            0,
+            5.4,
+            -13.15
+          ],
+          "width": 16.8,
+          "height": 7.6,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "curvature": 0.35,
+          "aspect_ratio": "2.21:1"
+        }
+      ],
+      "levels": [
+        {
+          "id": "stalls",
+          "name": "Auditorium",
+          "elevation": 0.35,
+          "sections": [
+            {
+              "code": "L",
+              "name": "Left block",
+              "tier": "recliner",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  -7.09,
+                  -4.64
+                ],
+                "angle": 0
+              },
+              "rows": 7,
+              "seats_per_row": 4,
+              "aisles_after": [],
+              "seat_pitch": 0.94,
+              "row_depth": 1.5,
+              "row_rise": 0.42,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 7,
+                  "ordinals": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "C",
+              "name": "Centre block",
+              "tier": "vip",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  0,
+                  -5.04
+                ],
+                "angle": 0
+              },
+              "rows": 8,
+              "seats_per_row": 8,
+              "aisles_after": [],
+              "seat_pitch": 0.94,
+              "row_depth": 1.5,
+              "row_rise": 0.42,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 8,
+                  "ordinals": [
+                    1,
+                    8
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "R",
+              "name": "Right block",
+              "tier": "recliner",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  7.09,
+                  -4.64
+                ],
+                "angle": 0
+              },
+              "rows": 7,
+              "seats_per_row": 4,
+              "aisles_after": [],
+              "seat_pitch": 0.94,
+              "row_depth": 1.5,
+              "row_rise": 0.42,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 7,
+                  "ordinals": [
+                    4
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "obstructions": [],
+      "enclosure": {
+        "shape": "rect",
+        "half_width": 11,
+        "half_depth": 14,
+        "wall_height": 11.200000000000001,
+        "roof": true,
+        "roof_height": 11.8,
+        "shell_color": "#161a22"
+      },
+      "notes": "22×28 m wide-pitch VIP leather recliner lounge with 1.50 m row depth & footrests."
+    }
+  },
+  {
+    "key": "4dx",
+    "label": "4DX-Style Motion Hall",
+    "summary": "22×28 m motion-pod auditorium with extra aisle & row safety clearance.",
+    "config": {
+      "schema_version": "1.0",
+      "type": "cinema",
+      "units": "meters",
+      "dimensions": {
+        "width": 22,
+        "depth": 28,
+        "height": 12.6
+      },
+      "screens": [
+        {
+          "id": "screen-1",
+          "label": "4DX-Style Motion Hall",
+          "kind": "projection",
+          "center": [
+            0,
+            5.8,
+            -13.15
+          ],
+          "width": 17.4,
+          "height": 8.2,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "curvature": 0.35,
+          "aspect_ratio": "2.12:1"
+        }
+      ],
+      "levels": [
+        {
+          "id": "stalls",
+          "name": "Auditorium",
+          "elevation": 0.35,
+          "sections": [
+            {
+              "code": "L",
+              "name": "Left block",
+              "tier": "recliner",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  -6.49,
+                  -4.64
+                ],
+                "angle": 0
+              },
+              "rows": 8,
+              "seats_per_row": 4,
+              "aisles_after": [],
+              "seat_pitch": 0.84,
+              "row_depth": 1.38,
+              "row_rise": 0.42,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 8,
+                  "ordinals": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "C",
+              "name": "Centre block",
+              "tier": "recliner",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  0,
+                  -5.04
+                ],
+                "angle": 0
+              },
+              "rows": 9,
+              "seats_per_row": 8,
+              "aisles_after": [],
+              "seat_pitch": 0.84,
+              "row_depth": 1.38,
+              "row_rise": 0.42,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 9,
+                  "ordinals": [
+                    1,
+                    8
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "R",
+              "name": "Right block",
+              "tier": "recliner",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  6.49,
+                  -4.64
+                ],
+                "angle": 0
+              },
+              "rows": 8,
+              "seats_per_row": 4,
+              "aisles_after": [],
+              "seat_pitch": 0.84,
+              "row_depth": 1.38,
+              "row_rise": 0.42,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 8,
+                  "ordinals": [
+                    4
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "obstructions": [],
+      "enclosure": {
+        "shape": "rect",
+        "half_width": 11,
+        "half_depth": 14,
+        "wall_height": 12,
+        "roof": true,
+        "roof_height": 12.6,
+        "shell_color": "#161a22"
+      },
+      "notes": "22×28 m motion-pod auditorium with extra aisle & row safety clearance."
+    }
+  },
+  {
+    "key": "screenx",
+    "label": "ScreenX 270° Auditorium",
+    "summary": "24×30 m flush side-wall projection hall with corner-to-corner 270° wrap canvas.",
+    "config": {
+      "schema_version": "1.0",
+      "type": "cinema",
+      "units": "meters",
+      "dimensions": {
+        "width": 24,
+        "depth": 30,
+        "height": 14.4
+      },
+      "screens": [
+        {
+          "id": "screen-1",
+          "label": "ScreenX 270° Auditorium",
+          "kind": "projection",
+          "center": [
+            0,
+            6.2,
+            -14.15
+          ],
+          "width": 23.3,
+          "height": 9.6,
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "curvature": 0,
+          "aspect_ratio": "2.39:1 + wings"
+        },
+        {
+          "id": "screenx-left",
+          "label": "ScreenX Left",
+          "kind": "projection",
+          "center": [
+            -11.66,
+            6.2,
+            -5.525
+          ],
+          "width": 17.25,
+          "height": 9.6,
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "screenx-right",
+          "label": "ScreenX Right",
+          "kind": "projection",
+          "center": [
+            11.66,
+            6.2,
+            -5.525
+          ],
+          "width": 17.25,
+          "height": 9.6,
+          "normal": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "levels": [
+        {
+          "id": "stalls",
+          "name": "Auditorium",
+          "elevation": 0.35,
+          "sections": [
+            {
+              "code": "L",
+              "name": "Left block",
+              "tier": "standard",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  -7.69,
+                  -5
+                ],
+                "angle": 0
+              },
+              "rows": 12,
+              "seats_per_row": 6,
+              "aisles_after": [],
+              "seat_pitch": 0.78,
+              "row_depth": 1.16,
+              "row_rise": 0.38,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 12,
+                  "ordinals": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "C",
+              "name": "Centre block",
+              "tier": "premium",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  0,
+                  -5.4
+                ],
+                "angle": 0
+              },
+              "rows": 13,
+              "seats_per_row": 10,
+              "aisles_after": [],
+              "seat_pitch": 0.78,
+              "row_depth": 1.16,
+              "row_rise": 0.38,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 13,
+                  "ordinals": [
+                    1,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "R",
+              "name": "Right block",
+              "tier": "standard",
+              "layout": {
+                "kind": "straight",
+                "origin": [
+                  7.69,
+                  -5
+                ],
+                "angle": 0
+              },
+              "rows": 12,
+              "seats_per_row": 6,
+              "aisles_after": [],
+              "seat_pitch": 0.78,
+              "row_depth": 1.16,
+              "row_rise": 0.38,
+              "elevation": 0.35,
+              "accessible": [
+                {
+                  "row": 12,
+                  "ordinals": [
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "obstructions": [],
+      "enclosure": {
+        "shape": "rect",
+        "half_width": 12,
+        "half_depth": 15,
+        "wall_height": 13.8,
+        "roof": true,
+        "roof_height": 14.4,
+        "shell_color": "#161a22"
+      },
+      "notes": "24×30 m flush side-wall projection hall with corner-to-corner 270° wrap canvas."
+    }
+  }
+]

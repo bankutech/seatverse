@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /manage
+Disallow: /bookings
+Disallow: /checkout
+Disallow: /compare
+Disallow: /login
+Disallow: /api/

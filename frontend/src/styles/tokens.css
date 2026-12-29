@@ -1,0 +1,80 @@
+/*
+ * SeatVerse 3D design tokens — clean dark cinema palette.
+ * Neutral charcoal surfaces, crisp white text, hairline borders, single electric-blue accent.
+ */
+:root {
+  --ink-950: #09090b;
+  --ink-900: #111114;
+  --ink-850: #18181b;
+  --ink-800: #222227;
+  --ink-700: #2e2e35;
+  --surface-panel: #111114;
+  --surface-raised: #18181b;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --ivory: #fafafa;
+  --ivory-dim: #d4d4d8;
+  --muted: #a1a1aa;
+
+  /* Inverse light surface for printed ticket stubs */
+  --paper: #f4f4f5;
+  --paper-ink: #09090b;
+  --paper-muted: #52525b;
+
+  /* Single primary accent */
+  --brass: #3b82f6;
+  --brass-bright: #60a5fa;
+  --brass-deep: #2563eb;
+  --brass-ink: #ffffff;
+
+  /* Category accents */
+  --gel-concert: #3b82f6;
+  --gel-sport: #22c55e;
+  --gel-cinema: #ef4444;
+  --gel-theatre: #a855f7;
+  --gel-talk: #14b8a6;
+  --gel: var(--brass);
+
+  --focus-ring: 2px solid var(--brass-bright);
+  --patina: #22c55e;
+  --clay: #ef4444;
+
+  --font-display: "Instrument Sans Variable", "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Instrument Sans Variable", "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Consistent rounded geometry */
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-sm: 6px;
+  --sheet-radius: 12px;
+
+  /* Layout: full-width sticky top bar */
+  --rail-w: 0px;
+  --topbar-h: 56px;
+  --header-h: 56px;
+  --gutter: clamp(16px, 3vw, 40px);
+  --page-max: 1280px;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+[data-gel="concert"] {
+  --gel: var(--gel-concert);
+}
+
+[data-gel="sport"] {
+  --gel: var(--gel-sport);
+}
+
+[data-gel="cinema"] {
+  --gel: var(--gel-cinema);
+}
+
+[data-gel="theatre"] {
+  --gel: var(--gel-theatre);
+}
+
+[data-gel="talk"] {
+  --gel: var(--gel-talk);
+}

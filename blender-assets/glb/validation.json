@@ -1,0 +1,374 @@
+[
+  {
+    "file": "glb/architecture/4dx.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/architecture/dolby.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/architecture/imax.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/architecture/recliner.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/architecture/screenx.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/architecture/standard.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/auditoriums/4dx_reference_auditorium.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/auditoriums/dolby_reference_auditorium.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/auditoriums/imax_reference_auditorium.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/auditoriums/recliner_reference_auditorium.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/auditoriums/screenx_reference_auditorium.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/auditoriums/standard_reference_auditorium.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_acoustic_panel.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_aisle_light.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_ceiling_baffle.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_exit_door.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_lobby_reception_counter.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_projector.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_queue_stanchion.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/part_SV_FIXTURE_surround_speaker.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/fixtures/SeatVerse_fixture_asset_library.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/4dx_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/boutique_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/dolby_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/imax_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/plf_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/recliner_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/screenx_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/SeatVerse_8_Format_Switch_DEMO.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/screens/standard_screen_module.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_accessible_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_accessible_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_concert_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_concert_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_premium_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_premium_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_recliner_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_recliner_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_standard_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_standard_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_theatre_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_theatre_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_transfer_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_transfer_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_vip_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "glb/seats/seat_vip_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_accessible_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_accessible_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_concert_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_concert_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_premium_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_premium_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_recliner_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_recliner_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_standard_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_standard_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_theatre_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_theatre_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_transfer_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_transfer_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_vip_lod0.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  },
+  {
+    "file": "../frontend/public/models/seat_vip_lod1.glb",
+    "errors": 0,
+    "warnings": 0,
+    "codes": []
+  }
+]
