@@ -4,6 +4,18 @@ SeatVerse 3D is a full-stack web application for exploring venues in 3D before b
 
 Sightline values and previews are geometry simulations derived from the venue model rather than photographs, laser surveys, or certified acoustic/ADA measurements. Payments run in demo mode only.
 
+![SeatVerse 3D hero auditorium overview](docs/screenshots/hero-overview.png)
+
+## Screenshots
+
+| Eye-level centre seat view | Side-by-side 2-seat comparison |
+| --- | --- |
+| ![Eye-level centre seat view](docs/screenshots/seat-view-centre.png) | ![Side-by-side comparison](docs/screenshots/compare-views.png) |
+
+| Film archive (`/movies`) | Events listing (`/events`) |
+| --- | --- |
+| ![Film archive](docs/screenshots/movies-archive.png) | ![Events listing](docs/screenshots/events-listing.png) |
+
 ## Interesting techniques
 
 - **On-demand WebGL rendering and context recovery:** The 3D views use [`frameloop="demand"`](https://r3f.docs.pmnd.rs/api/canvas#props) so idle scenes do not burn GPU frames. A cached WebGL2 probe checks capability once and releases the test context immediately via the [`WEBGL_lose_context`](https://developer.mozilla.org/en-US/docs/Web/API/WEBGL_lose_context) extension, while the canvas listens for [`webglcontextlost` and `webglcontextrestored`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/webglcontextlost_event) and exposes a manual retry fallback.
