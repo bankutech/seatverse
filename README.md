@@ -1,187 +1,220 @@
 # SeatVerse 3D
 
-**See the view before you buy the seat.**
+**See the exact view from your seat before you book it.**
 
-SeatVerse 3D is a full-stack 3D venue exploration and multi-seat booking platform built with **React 19**, **TypeScript**, **Three.js / React Three Fiber**, **Zustand**, **FastAPI**, **SQLAlchemy 2**, and **PostgreSQL 16**. It reconstructs venues from a single JSON schema (`schema_version: "1.0"`), lets users orbit the room or sit at any seat's eye point (`1.15 m` above floor elevation), compare up to 4 seats side by side, hold up to 10 seats transactionally for 8 minutes, and confirm bookings with HMAC-SHA256 signed door QR tokens.
+SeatVerse 3D is a full-stack 3D venue exploration and multi-seat ticket booking platform. Instead of choosing seats from flat 2D dots, users orbit realistic cinema halls, theatres, concert arenas, auditoriums, and stadiums built from a single JSON venue specification, glide down to any chair at eye height (`1.15 m`), inspect geometry-calculated viewing angles and distance, compare up to 4 seats side by side, hold up to 10 seats transactionally, and confirm demo bookings with HMAC-SHA256 signed QR tickets.
 
----
-
-## Key Features
-
-### 3D Venue Explorer & Cinema Simulator
-- **On-demand WebGL rendering (`frameloop="demand"`)** for low idle GPU usage on integrated graphics and ARM64 laptops.
-- **Instanced seating** across seven seat model classes (`standard`, `premium`, `recliner`, `vip`, `theatre`, `concert`, `accessible`) with four instanced material layers (upholstery, shell, hardware, cupholders) and automatic lower-detail geometry for large venues (`>= 1,000` seats).
-- **Accessible wheelchair bays**: step-free Front Row 1 positions in **Lumen Cinema** (`L-1-1`, `C-1-1`, `C-1-2`, `C-1-9`, `C-1-10`, `R-1-6`) rendered as open floor bays with wheel curbs and side transfer rail.
-- **Cinema architecture & safety details** (`CinemaInteriors.tsx`): front screen apron, enclosed rear acoustic wall, elevated rear crossover deck behind the top row, continuous steel aisle handrails, front `1:12` ADA ramps, dual rear exits, and rear projection booth window.
-- **Technical view**: turns the front projection screen translucent (`opacity: 0.34`) so behind-screen Front L/C/R speakers remain visible, renders omnidirectional subwoofer floor rings, and displays a 4-corner pyramidal projector throw frustum.
-- **Multi-format cinema support**: `standard`, `imax`, `dolby`, `screenx`, `plf`, `recliner`, `4dx`, and `boutique` (`frontend/src/venue-engine/cinemaFormats.ts`).
-- **First-person seat view**: camera lerps to `(seat.x, seat.y + 1.15, seat.z)` facing the stage, screen, or field. While seated, drag/touch looks around, wheel/pinch adjusts FOV (`20–74°`), arrow keys pan/tilt, and `Escape` returns to overview.
-- **Honest geometry preview**: every sightline readout is clearly labeled as a geometry-based simulation rather than photography or acoustic certification.
-
-### Multi-Seat Selection, Comparison & Booking
-- **Independent multi-seat selection (BookMyShow-style)**: click multiple available seats to add them to the booking tray (up to **10 seats** per reservation); clicking a selected seat deselects only that seat.
-- **Persistent selection**: selected seat IDs persist in `sessionStorage` per event and are filtered against live server availability on refresh.
-- **Optional side-by-side comparison**: compare up to **4 seats** independently on `/compare` with distance, elevation, off-axis angle, sightline rating, and live 3D seat-eye previews without reserving inventory.
-- **Transactional holds & concurrency**: `POST /api/events/{id}/reservations` locks seats inside a single database transaction with `SELECT ... FOR UPDATE`, enforces a partial unique index `uq_active_reservation_seat`, and automatically expires holds after 8 minutes.
-- **Showtime & format previews**: configured language/time and screen-format options are explicitly illustrative. The authoritative reservation and receipt use the published event's date/time and inventory; switching a preview does not create a separate screening.
-- **Signed door QR tickets**: confirmed bookings generate an HMAC-SHA256 signed token (`SV1.<reference>.<event_id>.<sig16>`) verified by the box-office check-in desk (`POST /api/bookings/{reference}/check-in`).
-
-### Seeded Venues & Events
-- **Aurora Arena** (`arena`) — 8,340 seats
-- **Meridian Stadium** (`stadium`) — 24,160 seats
-- **Lumen Cinema** (`cinema`) — 284 seats (enlarged `24 × 30 × 14 m` hall, `16.0 × 7.4 m` screen, Front Row 1 wheelchair bays)
-- **Odeon Theatre** (`theatre`) — 1,002 seats
-- **Helios Auditorium** (`auditorium`) — 372 seats
+> **Simulation note:** Sightline previews and scores are geometry-based simulations calculated from the venue model — not photographs, laser surveys, or certified acoustic/ADA measurements. Payments run in `demo` mode only (no real money or card data).
 
 ---
 
 ## Tech Stack
 
-| Layer | Technology |
-| --- | --- |
-| Frontend | React 19, TypeScript (strict), Vite 8 (Rolldown), Zustand 5, React Router |
-| 3D Engine | Three.js 0.188, `@react-three/fiber` 9, `@react-three/drei` 10 |
-| Styling | Custom CSS design tokens (`tokens.css`, `base.css`, `app.css`, `redesign.css`), `@fontsource` fonts |
-| Backend | Python 3.13, FastAPI, SQLAlchemy 2, Alembic, `pg8000` (pure-Python PostgreSQL driver) |
-| Database | PostgreSQL 16 (local, no Docker required) |
-| Auth & Security | `scrypt` password hashing, HS256 JWT (`PyJWT`), HMAC-SHA256 ticket tokens, rate limiting, security headers, audit logs |
-| Testing | `pytest`, `vitest`, Testing Library, ESLint, Playwright E2E |
+![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=09090b)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-0.188-000000?style=flat-square&logo=three.js&logoColor=white)
+![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-5-443E38?style=flat-square)
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy 2](https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-GLB%20Assets-F5792A?style=flat-square&logo=blender&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-E2E-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-74%20Passed-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 ---
 
-## Quick Start (Windows / No Docker)
+## Key Features
 
-Prerequisites: **Node.js 20+**, **Python 3.13**, **`uv`**, and local **PostgreSQL 14+** (default port `5433`).
+- **First-Person 3D Seat Previews:** Smooth elevated-arc camera dolly from wide auditorium overview directly to any seat's eye point (`1.15 m` above floor elevation), with free-look, zoom, keyboard navigation, and accessible 2D fallback.
+- **Multi-Venue & Multi-Format 3D Engine:** Supports cinema, theatre, concert arena, stadium, and auditorium layouts across **5 venues / 34,158 configured seats**, **62 validated Blender GLB assets**, and 6 distinct cinema formats (`standard`, `imax`, `dolby`, `4dx`, `screenx`, `recliner`) using instanced seating and on-demand rendering (`frameloop="demand"`).
+- **BookMyShow-Style Multi-Seat Selection & Comparison:** Select up to **10 seats** independently in 3D or the seat index, persist selections across refreshes, and optionally compare up to **4 seats** side by side with live 3D previews without reserving inventory.
+- **Concurrency-Safe Holds & Payment Intent Flow:** PostgreSQL row-level locking (`SELECT ... FOR UPDATE`), partial unique index on active holds, 8-minute expiry sweeps, idempotency keys, and a replay-safe sandbox `PaymentIntent` + HMAC-SHA256 webhook state machine (`pending → succeeded | failed | refund_pending → refunded`).
+- **Editorial Dark Cinema UI & Film Archive:** Clean `#09090b` / `#3b82f6` responsive interface (`1440×900` desktop & `390×844` mobile), full-width sticky top navigation, Indian cinema reference archive (`/movies`) with truthful empty-showtime labeling, and signed `SV1.` QR tickets verified by the box-office desk.
 
-### 1. Start PostgreSQL
+---
+
+## Installation Instructions
+
+### Prerequisites
+- **Node.js 20+** and `npm`
+- **Python 3.13** and [`uv`](https://docs.astral.sh/uv/)
+- Local **PostgreSQL 14+** (default port `5433`, **no Docker required**)
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/bankutech/seatverse.git
+cd seatverse
+```
+
+### 2. Start PostgreSQL
+On **Windows (PowerShell)**:
 ```powershell
-# Using the repository script (adjust SEATVERSE_PG_BIN if PostgreSQL is installed elsewhere)
 powershell -ExecutionPolicy Bypass -File scripts/pg.ps1 start
 powershell -ExecutionPolicy Bypass -File scripts/pg.ps1 status
 ```
-
-On macOS/Linux/Git Bash:
+On **macOS / Linux / Git Bash**:
 ```bash
 bash scripts/pg.sh start
 ```
 
-### 2. Backend Setup & Run
+### 3. Configure, Migrate & Run the Backend
 ```powershell
 cd backend
 uv venv .venv --python 3.13
 uv pip install --python .venv/Scripts/python.exe -r requirements.txt
-if (!(Test-Path .env)) { Copy-Item .env.example .env }  # preserve existing settings
+Copy-Item .env.example .env
 .\.venv\Scripts\python.exe -m alembic upgrade head
 .\.venv\Scripts\python.exe -m app.seed
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-### 3. Frontend Setup & Run
+### 4. Install & Run the Frontend
 ```powershell
-cd frontend
+cd ../frontend
 npm install
-npm run dev   # http://127.0.0.1:5173 (proxies /api and /api/ws to :8000)
+npm run dev
 ```
+Open **http://127.0.0.1:5173** (Vite proxies `/api` and WebSockets to `http://127.0.0.1:8000`).
 
 ### Demo Accounts (local development only)
-- Attendee: `demo@seatverse.dev` / `demo1234`
-- Organizer: `organizer@seatverse.dev` / `organizer1234`
-- Admin: `admin@seatverse.dev` / `admin1234`
+| Role | Email | Password |
+| --- | --- | --- |
+| Attendee | `demo@seatverse.dev` | `demo1234` |
+| Organizer | `organizer@seatverse.dev` | `organizer1234` |
+| Admin | `admin@seatverse.dev` | `admin1234` |
 
 ---
 
-## Project Structure
+## Usage Examples
 
-```text
-Seat Verse/
-├─ backend/
-│  ├─ app/
-│  │  ├─ main.py              FastAPI app, middleware, WebSockets, expiry sweeper, optional SPA static serving
-│  │  ├─ config.py            Environment settings (pydantic-settings)
-│  │  ├─ models.py            SQLAlchemy ORM models
-│  │  ├─ schemas.py           Strict Pydantic API contracts
-│  │  ├─ security.py          scrypt hashing, JWT encode/decode, HMAC-SHA256 SV1 ticket signing
-│  │  ├─ geometry/            Venue schema v1.0, layout generator, sightline ray-box engine
-│  │  ├─ services/            Inventory, transactional booking, catalog, idempotency, audit
-│  │  ├─ routers/             auth, venues, events, bookings, desk (cancel, check-in, admin users)
-│  │  ├─ seed_presets.py      5 venue configurations, events, and demo users
-│  │  └─ seed.py              Database seed CLI
-│  ├─ migrations/             Alembic schema migrations
-│  └─ tests/                  pytest test suite
-├─ frontend/
-│  ├─ e2e/                    Playwright end-to-end specs
-│  ├─ vite.config.ts          Rolldown code splitting (every JS chunk < 500 kB)
-│  └─ src/
-│     ├─ pages/               Landing, Events, EventDetail, Explore, Compare, Checkout, Bookings, Desk, Manage, Builders
-│     ├─ components/          CinemaDock, ExplorePanels, TicketCode, SiteHeader, VenueLoader, StateViews
-│     ├─ three/               VenueCanvas, VenueScene, Architecture, CinemaInteriors, Screen, SeatInstances, CameraRig, Markers
-│     ├─ venue-engine/        camera.ts, cinemaFormats.ts, sightlines.ts, terrace.ts
-│     ├─ store/               auth.ts, explore.ts (Zustand + sessionStorage seat persistence)
-│     └─ styles/              tokens.css, base.css, app.css, redesign.css
-├─ docs/                      Architecture, API, DB, geometry, 3D engine, deployment, design, limitations
-└─ scripts/                   Local PostgreSQL helpers (pg.ps1, pg.sh)
+### Check API Health & Readiness
+```bash
+curl http://127.0.0.1:8000/api/health
+# {"status":"ok","database":"ok"}
+
+curl http://127.0.0.1:8000/api/ready
+# {"ready":true,"database":"ok","schema_revision":"f1a2b3c4d5e6","payment_provider":"demo"}
+```
+
+### Authenticate & Hold Seats
+```bash
+# 1. Sign in with the local demo attendee account
+TOKEN=$(curl -s -X POST http://127.0.0.1:8000/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email":"demo@seatverse.dev","password":"demo1234"}' \
+  | python -c "import sys,json; print(json.load(sys.stdin)['access_token'])")
+
+# 2. List events
+curl -s http://127.0.0.1:8000/api/events | python -m json.tool | head -n 20
+
+# 3. Hold 2 seats with an idempotency key (replace event_id and seat_ids)
+curl -X POST http://127.0.0.1:8000/api/events/1/reservations \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: demo-hold-001" \
+  -d '{"seat_ids":[101,102]}'
+```
+
+### Create a Sandbox Pending Payment Intent
+```bash
+curl -X POST http://127.0.0.1:8000/api/payments/intents \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: demo-intent-001" \
+  -d '{"reservation_ids":[1,2]}'
+```
+
+### Run Verification Suites
+```powershell
+# Backend tests (isolated PostgreSQL)
+cd backend
+.\.venv\Scripts\python.exe -m pytest -q
+
+# Frontend lint, unit tests & production build
+cd ../frontend
+npm run lint
+npm test -- --maxWorkers 2
+npm run build
+
+# Validate Blender GLB assets
+cd ../blender-assets
+node source/validate.cjs
 ```
 
 ---
 
-## Verification & Performance
+## Configuration
 
-See [the current release verification report](PRODUCTION_READINESS.md) for actual test results, reproducible checks, and remaining production prerequisites. Do not run `app.seed --reset` against an existing database containing data you need.
+Copy `backend/.env.example` to `backend/.env`. Never commit `.env` files or secrets.
 
-Latest verified checks in this workspace:
-
-| Check | Command | Result |
+| Variable | Default | Description |
 | --- | --- | --- |
-| Backend migrations + tests | `alembic upgrade head && pytest -q` | **123 passed**, 0 failed (isolated PostgreSQL, Alembic head `f1a2b3c4d5e6`) |
-| Blender GLB asset validation | `node source/validate.cjs` | **62 GLBs**, **0 errors, 0 warnings** |
-| Frontend lint | `npm run lint` | **0 errors, 0 warnings** |
-| Frontend typecheck + production build | `npm run build` | **Exit 0**, built in `460ms`, **0 chunk warnings** |
-| Frontend unit tests | `npm test -- --maxWorkers 2` | **11 test files, 74 passed**, 0 failed |
-| Isolated built-app E2E | `live-runtime-fix.spec.ts` / `release-cinema.spec.ts` | **PASS**, 0 console errors |
-
-### Bundle Optimization (`< 500 kB` per JS chunk)
-Vite (`rolldownOptions.codeSplitting.groups`) splits heavy 3D libraries cleanly so every emitted JS chunk stays under `500 kB`:
-- `three` — `423.60 kB` (`104.94 kB` gzip)
-- `three-core` — `386.08 kB` (`102.24 kB` gzip)
-- `react` — `256.68 kB` (`81.61 kB` gzip)
-- `r3f` — `164.59 kB` (`51.97 kB` gzip)
-- `VenueCanvas` — `70.31 kB` (`23.47 kB` gzip)
-- `index.css` — `96.92 kB` (`19.25 kB` gzip)
-- `three-stdlib` — `15.24 kB` (`4.58 kB` gzip)
-- `drei` — `15.17 kB` (`5.77 kB` gzip)
+| `ENVIRONMENT` | `development` | Runtime mode (`development`, `test`, `production`) |
+| `DATABASE_URL` | `postgresql+pg8000://seatverse@127.0.0.1:5433/seatverse` | PostgreSQL connection URL |
+| `JWT_SECRET` | dev-only placeholder | Random `>= 32`-char secret required in production |
+| `ACCESS_TOKEN_MINUTES` | `720` | JWT / session cookie lifetime in minutes |
+| `RESERVATION_TTL_SECONDS` | `480` | Hold duration before unpaid seats expire (8 min) |
+| `MAX_SEATS_PER_BOOKING` | `10` | Maximum seats selectable per reservation |
+| `CORS_ORIGINS` | `http://127.0.0.1:5173,http://localhost:5173` | Comma-separated allowed browser origins |
+| `PAYMENT_PROVIDER` | `demo` | Payment gateway mode (`demo` is blocked in production) |
+| `RATE_LIMIT_ENABLED` | `true` | Enables auth and booking rate limits |
+| `AUTH_RATE_LIMIT_PER_MINUTE` | `20` | Per-IP auth request limit per minute |
+| `BOOKING_RATE_LIMIT_PER_MINUTE` | `60` | Per-IP booking/reservation request limit per minute |
+| `STATIC_DIR` | *(unset)* | Optional path (e.g. `../frontend/dist`) for single-origin serving |
 
 ---
 
-## Security & Data Integrity
+## API Documentation
 
-- **Passwords**: `scrypt` with random 16-byte per-password salts.
-- **Sessions & tokens**: HS256 JWT (`exp`, `iat`, `sub`, `jti`) and `SV1.` HMAC-SHA256 signed door QR tokens; tampered tokens are rejected at check-in.
-- **Concurrency**: PostgreSQL row-level locking (`SELECT ... FOR UPDATE`) plus partial unique index on active seat reservations prevent double-booking races.
-- **Request hygiene**: Pydantic `extra="forbid"`, rate limiting, CORS allow-list, 1 MB body guard, security headers, and audit logging.
-- **Payments**: fails closed unless explicitly set to `demo` (no raw card fields exist in UI or API).
+Interactive OpenAPI docs are served locally at **http://127.0.0.1:8000/api/docs** when the backend is running.
+
+| Method | Endpoint | Auth | Description |
+| --- | --- | --- | --- |
+| `GET` | `/api/health` | Public | Liveness and database connectivity check |
+| `GET` | `/api/ready` | Public | Readiness check including Alembic schema revision |
+| `POST` | `/api/auth/register` | Public | Register a new attendee account |
+| `POST` | `/api/auth/login` | Public | Sign in and set HttpOnly cookie + return bearer token |
+| `POST` | `/api/auth/logout` | Auth | Revoke token and clear session cookie |
+| `GET` | `/api/auth/session` | Public | Return current signed-in user or `null` |
+| `GET` | `/api/venues` | Public | List venues and capacities |
+| `GET` | `/api/events` | Public | Filter published events |
+| `GET` | `/api/events/{id}/seats` | Public | Compact seat inventory with ETag caching |
+| `POST` | `/api/events/{id}/reservations` | Auth | Transactionally hold up to 10 seats (`Idempotency-Key`) |
+| `DELETE` | `/api/reservations/{id}` | Auth | Release an active seat hold |
+| `POST` | `/api/bookings` | Auth | Confirm held seats (demo gateway) |
+| `GET` | `/api/me/bookings` | Auth | List current user's bookings and signed QR tokens |
+| `POST` | `/api/bookings/{ref}/cancel` | Auth | Cancel a booking and release seats |
+| `POST` | `/api/bookings/{ref}/check-in` | Staff | Verify and check in a signed `SV1.` QR ticket |
+| `POST` | `/api/payments/intents` | Auth | Create a sandbox pending payment intent |
+| `GET` | `/api/payments/intents/{ref}` | Auth | Poll payment intent status |
+| `POST` | `/api/payments/intents/{ref}/refund` | Auth | Trigger refund flow on an eligible intent |
+| `GET` | `/api/movies` | Public | List Indian cinema archive films and linked screenings |
+| `GET` | `/api/practice/{format}` | Public | Load a 3D reference auditorium (`standard`, `imax`, `dolby`, `4dx`, `screenx`, `recliner`) |
 
 ---
 
-## Known Limitations
+## Contributing Guidelines
 
-- Sightline previews and quality scores are **geometry-based simulations**, not photographs, laser surveys, or certified acoustic measurements.
-- Accessibility layouts in 3D represent design geometry only and do **not** certify legal ADA/local building-code compliance.
-- Payment processing uses a **demo gateway** only — real PSP integration (Stripe/Razorpay) is intentionally not enabled.
-- Rate limiting, inventory response cache, and WebSocket room broadcasting are **in-process** (use a single uvicorn worker per instance, or back them with a shared store before horizontal scaling).
-- Real-GPU frame timing and multi-browser mobile device matrices are not automated in this repo.
+1. **Fork & branch** from `main` using a descriptive branch name (e.g. `feat/cinema-lod` or `fix/hold-expiry`).
+2. **Keep changes scoped** — preserve existing API contracts, migration history, and authored Blender `.blend`/`.glb` assets.
+3. **Never commit secrets or local data** (`backend/.env`, `backend/.pgdata/`, `*.dump`, `frontend/artifacts/`).
+4. **Verify before opening a PR:**
+   - Backend: `pytest -q` passes against an isolated PostgreSQL database.
+   - Frontend: `npm run lint`, `npm test -- --maxWorkers 2`, and `npm run build` pass with zero errors.
+   - 3D changes: `node blender-assets/source/validate.cjs` passes with `0 errors`.
+5. **Open a Pull Request** summarizing what changed, why, and the test results you ran (include screenshots for UI changes).
 
 ---
 
-## Documentation
+## License Information
 
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- [docs/API.md](docs/API.md)
-- [docs/DATABASE.md](docs/DATABASE.md)
-- [docs/VENUE_SPEC.md](docs/VENUE_SPEC.md)
-- [docs/GEOMETRY_ENGINE.md](docs/GEOMETRY_ENGINE.md)
-- [docs/3D_ENGINE.md](docs/3D_ENGINE.md)
-- [docs/TESTING.md](docs/TESTING.md)
-- [docs/SETUP.md](docs/SETUP.md)
-- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
-- [docs/DESIGN.md](docs/DESIGN.md)
-- [docs/LIMITATIONS.md](docs/LIMITATIONS.md)
+No `LICENSE` file is currently included in this repository. All rights are reserved by the repository owner until an explicit open-source license is added.
+
+---
+
+## Contact & Support
+
+- **Issues & Bug Reports:** [github.com/bankutech/seatverse/issues](https://github.com/bankutech/seatverse/issues)
+- **Additional Docs:** [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md) · [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · [docs/API.md](docs/API.md) · [docs/SETUP.md](docs/SETUP.md) · [docs/LIMITATIONS.md](docs/LIMITATIONS.md)
