@@ -1,0 +1,143 @@
+<svg role="img" aria-label="SeatVerse 3D workflow flowchart" width="666pt" height="1029pt"
+ viewBox="0.00 0.00 665.56 1028.87" xmlns="http://www.w3.org/2000/svg" >
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(17.28 1011.59)">
+<title>G</title>
+<polygon fill="#f3f6f9" stroke="transparent" points="-17.28,17.28 -17.28,-1011.59 648.28,-1011.59 648.28,17.28 -17.28,17.28"/>
+<text text-anchor="middle" x="315.5" y="-970.31" font-family="Arial" font-size="25.00" fill="#162f44">SeatVerse 3D — Workflow flowchart</text>
+
+<g id="node1" class="node">
+<title>A</title>
+<ellipse fill="#dff3e8" stroke="#2d7554" stroke-width="2" cx="223" cy="-930.73" rx="171.24" ry="27.65"/>
+<text text-anchor="middle" x="223" y="-925.43" font-family="Arial" font-size="21.00" fill="#152f43">Start booking workflow</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#ffffff" stroke="#46758e" stroke-width="2" d="M345.5,-866.15C345.5,-866.15 100.5,-866.15 100.5,-866.15 94.5,-866.15 88.5,-860.15 88.5,-854.15 88.5,-854.15 88.5,-816.15 88.5,-816.15 88.5,-810.15 94.5,-804.15 100.5,-804.15 100.5,-804.15 345.5,-804.15 345.5,-804.15 351.5,-804.15 357.5,-810.15 357.5,-816.15 357.5,-816.15 357.5,-854.15 357.5,-854.15 357.5,-860.15 351.5,-866.15 345.5,-866.15"/>
+<text text-anchor="middle" x="223" y="-841.35" font-family="Arial" font-size="21.00" fill="#152f43">Explore venue and select</text>
+<text text-anchor="middle" x="223" y="-818.35" font-family="Arial" font-size="21.00" fill="#152f43">seats</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M223,-902.92C223,-894.69 223,-885.44 223,-876.52"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="226.5,-876.26 223,-866.26 219.5,-876.26 226.5,-876.26"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#ffffff" stroke="#46758e" stroke-width="2" d="M320.5,-767.15C320.5,-767.15 125.5,-767.15 125.5,-767.15 119.5,-767.15 113.5,-761.15 113.5,-755.15 113.5,-755.15 113.5,-740.15 113.5,-740.15 113.5,-734.15 119.5,-728.15 125.5,-728.15 125.5,-728.15 320.5,-728.15 320.5,-728.15 326.5,-728.15 332.5,-734.15 332.5,-740.15 332.5,-740.15 332.5,-755.15 332.5,-755.15 332.5,-761.15 326.5,-767.15 320.5,-767.15"/>
+<text text-anchor="middle" x="223" y="-742.35" font-family="Arial" font-size="21.00" fill="#152f43">Request reservation</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M223,-803.77C223,-795.2 223,-785.9 223,-777.42"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="226.5,-777.25 223,-767.25 219.5,-777.25 226.5,-777.25"/>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#fff1cf" stroke="#a26a11" stroke-width="2" points="223,-691.15 0,-629.15 223,-567.15 446,-629.15 223,-691.15"/>
+<text text-anchor="middle" x="223" y="-635.35" font-family="Arial" font-size="21.00" fill="#152f43">Event published and</text>
+<text text-anchor="middle" x="223" y="-612.35" font-family="Arial" font-size="21.00" fill="#152f43">future?</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M223,-727.94C223,-720.39 223,-711.18 223,-701.45"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="226.5,-701.17 223,-691.17 219.5,-701.17 226.5,-701.17"/>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#ffffff" stroke="#46758e" stroke-width="2" d="M299,-329.15C299,-329.15 123,-329.15 123,-329.15 117,-329.15 111,-323.15 111,-317.15 111,-317.15 111,-302.15 111,-302.15 111,-296.15 117,-290.15 123,-290.15 123,-290.15 299,-290.15 299,-290.15 305,-290.15 311,-296.15 311,-302.15 311,-302.15 311,-317.15 311,-317.15 311,-323.15 305,-329.15 299,-329.15"/>
+<text text-anchor="middle" x="211" y="-304.35" font-family="Arial" font-size="21.00" fill="#152f43">Reject reservation</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M217.44,-568.46C214.71,-539.2 212,-510.15 212,-510.15 212,-510.15 211.42,-394.96 211.15,-339.64"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="214.64,-339.41 211.09,-329.42 207.64,-339.44 214.64,-339.41"/>
+<text text-anchor="middle" x="224.5" y="-443.45" font-family="Arial" font-size="19.00" fill="#244a64">No</text>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#fff1cf" stroke="#a26a11" stroke-width="2" points="442,-510.15 253,-448.15 442,-386.15 631,-448.15 442,-510.15"/>
+<text text-anchor="middle" x="442" y="-454.35" font-family="Arial" font-size="21.00" fill="#152f43">Requested seats</text>
+<text text-anchor="middle" x="442" y="-431.35" font-family="Arial" font-size="21.00" fill="#152f43">available?</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M278.83,-582.52C309.91,-557.12 348.64,-525.46 380.58,-499.36"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="383.01,-501.89 388.54,-492.85 378.58,-496.47 383.01,-501.89"/>
+<text text-anchor="middle" x="355" y="-533.95" font-family="Arial" font-size="19.00" fill="#244a64">Yes</text>
+</g>
+
+<g id="node10" class="node">
+<title>J</title>
+<ellipse fill="#dff3e8" stroke="#2d7554" stroke-width="2" cx="258" cy="-27.58" rx="101.65" ry="27.65"/>
+<text text-anchor="middle" x="258" y="-22.28" font-family="Arial" font-size="21.00" fill="#152f43">End request</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>E&#45;&gt;J</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M214.16,-289.84C221.86,-243.93 241.74,-125.49 251.87,-65.12"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="255.32,-65.7 253.52,-55.25 248.42,-64.54 255.32,-65.7"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>F&#45;&gt;E</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M375.5,-407.86C335.36,-384.14 285.55,-354.7 251.31,-334.48"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="252.92,-331.36 242.53,-329.28 249.35,-337.38 252.92,-331.36"/>
+<text text-anchor="middle" x="317.5" y="-352.95" font-family="Arial" font-size="19.00" fill="#244a64">No</text>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#ffffff" stroke="#46758e" stroke-width="2" d="M528.5,-329.15C528.5,-329.15 355.5,-329.15 355.5,-329.15 349.5,-329.15 343.5,-323.15 343.5,-317.15 343.5,-317.15 343.5,-302.15 343.5,-302.15 343.5,-296.15 349.5,-290.15 355.5,-290.15 355.5,-290.15 528.5,-290.15 528.5,-290.15 534.5,-290.15 540.5,-296.15 540.5,-302.15 540.5,-302.15 540.5,-317.15 540.5,-317.15 540.5,-323.15 534.5,-329.15 528.5,-329.15"/>
+<text text-anchor="middle" x="442" y="-304.35" font-family="Arial" font-size="21.00" fill="#152f43">Create timed hold</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M442,-386.09C442,-369.85 442,-353.06 442,-339.45"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="445.5,-339.29 442,-329.29 438.5,-339.29 445.5,-339.29"/>
+<text text-anchor="middle" x="458" y="-352.95" font-family="Arial" font-size="19.00" fill="#244a64">Yes</text>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#ffffff" stroke="#46758e" stroke-width="2" d="M541.5,-253.15C541.5,-253.15 314.5,-253.15 314.5,-253.15 308.5,-253.15 302.5,-247.15 302.5,-241.15 302.5,-241.15 302.5,-203.15 302.5,-203.15 302.5,-197.15 308.5,-191.15 314.5,-191.15 314.5,-191.15 541.5,-191.15 541.5,-191.15 547.5,-191.15 553.5,-197.15 553.5,-203.15 553.5,-203.15 553.5,-241.15 553.5,-241.15 553.5,-247.15 547.5,-253.15 541.5,-253.15"/>
+<text text-anchor="middle" x="428" y="-228.35" font-family="Arial" font-size="21.00" fill="#152f43">Convert active hold into</text>
+<text text-anchor="middle" x="428" y="-205.35" font-family="Arial" font-size="21.00" fill="#152f43">booking</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M438.96,-290.1C437.67,-282.24 436.12,-272.75 434.59,-263.42"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="438.03,-262.74 432.96,-253.44 431.12,-263.87 438.03,-262.74"/>
+</g>
+
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#ffffff" stroke="#46758e" stroke-width="2" d="M500.5,-154.15C500.5,-154.15 309.5,-154.15 309.5,-154.15 303.5,-154.15 297.5,-148.15 297.5,-142.15 297.5,-142.15 297.5,-104.15 297.5,-104.15 297.5,-98.15 303.5,-92.15 309.5,-92.15 309.5,-92.15 500.5,-92.15 500.5,-92.15 506.5,-92.15 512.5,-98.15 512.5,-104.15 512.5,-104.15 512.5,-142.15 512.5,-142.15 512.5,-148.15 506.5,-154.15 500.5,-154.15"/>
+<text text-anchor="middle" x="405" y="-129.35" font-family="Arial" font-size="21.00" fill="#152f43">Return booking and</text>
+<text text-anchor="middle" x="405" y="-106.35" font-family="Arial" font-size="21.00" fill="#152f43">inventory state</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M420.85,-190.99C418.84,-182.51 416.62,-173.15 414.49,-164.18"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="417.86,-163.22 412.15,-154.3 411.05,-164.83 417.86,-163.22"/>
+</g>
+
+<g id="edge11" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#386781" stroke-width="2" d="M357.68,-92.03C340.95,-81.38 322.15,-69.41 305.42,-58.76"/>
+<polygon fill="#386781" stroke="#386781" stroke-width="2" points="307.19,-55.74 296.88,-53.33 303.43,-61.65 307.19,-55.74"/>
+</g>
+</g>
+</svg>

@@ -24,20 +24,9 @@ A flat seating chart can show availability but gives little understanding of per
 
 ### System Architecture
 
-```mermaid
-flowchart TD
-    A([Start booking workflow]) --> B["Explore venue and select seats"]
-    B --> C["Request reservation"]
-    C --> D{"Event published and future?"}
-    D -->|No| E["Reject reservation"]
-    D -->|Yes| F{"Requested seats available?"}
-    F -->|No| E
-    F -->|Yes| G["Create timed hold"]
-    G --> H["Convert active hold into booking"]
-    H --> I["Return booking and inventory state"]
-    E --> J([End request])
-    I --> J
-```
+![Source-derived SeatVerse 3D workflow](docs/portfolio-architecture.svg)
+
+[Mermaid source](docs/portfolio-architecture.mmd)
 
 ### Engineering decisions
 
